@@ -2,6 +2,6 @@
 
 A proud future student in Computer Engineering at the University of Illinois Urbana-Champaign (UIUC).
 
-As of now, actively developing my technical skills in languages like Python, Swift, and Java, and I have hands-on experience with the Apple Vision Framework from my project I am currently working on, Kard Agent: A Pokémon Portfolio Tracker.
+Actively developing hands-on technical experience across software and hardware, from full-stack web applications powered by the Google Gemini API to embedded IoT systems with custom circuit design and a filed USPTO provisional patent. Comfortable working across Python, Swift, C++, Java, and JavaScript, with experience in microcontrollers, PCB design, and IoT protocols.
 
-At the moment, I am seeking internship opportunities for Summer 2026 where I can contribute to a team and apply my problem-solving skills to real-world engineering challenges. I'm always open to connecting with professionals and students in the field, feel free to reach out!
+Currently seeking internship opportunities for Summer 2026 where I can apply my problem-solving skills to real-world engineering challenges. Always open to connecting with professionals and students in the field, feel free to reach out!
