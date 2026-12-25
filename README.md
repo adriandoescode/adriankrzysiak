@@ -1,7 +1,15 @@
 # Hi, I'm Adrian Krzysiak 👋
 
-A proud student in Computer Engineering at the University of Illinois Urbana-Champaign (UIUC).
+I'm a Computer Engineering student at UIUC, and I like building the whole thing: the board, the firmware, and the software that talks to it.
 
-Actively developing hands-on technical experience across software and hardware, from full-stack web applications powered by the Google Gemini API to embedded IoT systems with custom circuit design and a filed USPTO provisional patent. Comfortable working across Python, Swift, C++, Java, and JavaScript, with experience in microcontrollers, PCB design, and IoT protocols.
+My biggest project is Revive-90, a patent-pending hydration alarm. I designed the PCB through 3 revisions, hand-assembled 8 boards, and ported the firmware from MicroPython to C, which cut sensor read time from 377 to 68 µs. When the alarm audio came out too quiet, I traced it with an oscilloscope to a low-pass filter and fixed it.
 
-Currently seeking internship opportunities for Summer 2027 where I can apply my problem-solving skills to real-world engineering challenges. Always open to connecting with professionals and students in the field, feel free to reach out!
+Now I do research at UIUC's Photonic Systems Laboratory. I'm working on a robotics project with CMU and Northeastern, where I'm developing a FreeRTOS gripper sensor, bringing up a depth camera on a KUKA robot arm, and building the arm's digital twin in Python.
+
+🔧 What I work with
+
+▸ Languages: C, C++, Python, MicroPython, Verilog
+▸ Hardware: PCB design, board bring-up, soldering, oscilloscope, logic analyzer
+▸ Embedded: RP2350 (ARM Cortex-M33), Raspberry Pi, Linux
+
+📩 I'm looking for a Summer 2027 internship in embedded systems or firmware. If your team is hiring, send me a message!
